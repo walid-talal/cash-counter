@@ -1,5 +1,7 @@
 # حاسبة عد النقود — Cash Counter
 
+<img src="icon.png" width="88" alt="Cash Counter">
+
 ## العربية
 
 **حاسبة عد النقود** تطبيق صغير لعدّ الفئات النقدية بسرعة وحساب الإجمالي في ثواني، من غير إنترنت ومن غير حساب.
@@ -9,6 +11,12 @@
 - حفظ آخر جلسة عدّ والرجوع لها.
 - واجهة عربية وإنجليزية، ووضع ليلي.
 - بياناتك على جهازك فقط.
+
+### صور من التطبيق
+
+| عدّ الفئات | سجل المعاملات |
+| --- | --- |
+| ![عدّ الفئات](ar-1.png) | ![سجل المعاملات](ar-2.png) |
 
 ### التحميل
 
@@ -23,6 +31,12 @@
 - Keeps your last counting session.
 - Arabic and English interface, dark mode.
 - Your data stays on your device.
+
+### Screenshots
+
+| Counting | Transactions |
+| --- | --- |
+| ![Counting](en-1.png) | ![Transactions](en-2.png) |
 
 ### Download
 
